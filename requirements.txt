@@ -1,2 +1,2 @@
 # 生成器与测试共用（tools/build_map.py 需要 YAML 解析）
-pyyaml==6.0.3
+pyyaml==6.0.4
