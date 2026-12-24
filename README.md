@@ -2,7 +2,7 @@
 
 > [!NOTE]
 > **📌 仓库状态** · 🟢 新建（首个提交） · `Python` · **门户与治理**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 把「十五五」规划 109 项重大工程做成**逐条可核验**的条目地图：每条都能回到官方文本的专栏与条目号，再挂上本团队的能力缺口与关联仓。
 
@@ -90,10 +90,10 @@ python3 tools/verify_sources.py --pdf /path/to/fyp15.pdf
 
 | 项目 | 关系 |
 |---|---|
-| [evidence-schema](https://github.com/yimeng2026/evidence-schema) | 五级证据量表与快照格式（本仓证据分级的口径来源） |
-| [ria-lint](https://github.com/yimeng2026/ria-lint) | 判据 lint 与可复算回执 |
-| [garden-index](https://github.com/yimeng2026/garden-index) | 全花园目录 |
-| [garden-registry](https://github.com/yimeng2026/garden-registry) | 运营登记与可开工判定 |
-| [garden-pipeline](https://github.com/yimeng2026/garden-pipeline) | 预注册→实验→零模型→五态→登记→元审计的公共底座 |
+| [evidence-schema](https://github.com/YIMENGLAOSHI/evidence-schema) | 五级证据量表与快照格式（本仓证据分级的口径来源） |
+| [ria-lint](https://github.com/YIMENGLAOSHI/ria-lint) | 判据 lint 与可复算回执 |
+| [garden-index](https://github.com/YIMENGLAOSHI/garden-index) | 全花园目录 |
+| [garden-registry](https://github.com/YIMENGLAOSHI/garden-registry) | 运营登记与可开工判定 |
+| [garden-pipeline](https://github.com/YIMENGLAOSHI/garden-pipeline) | 预注册→实验→零模型→五态→登记→元审计的公共底座 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
